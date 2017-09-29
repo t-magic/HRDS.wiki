@@ -18,6 +18,6 @@ install.packages("GPArotation", dependencies= T, repos = repos)
 install.packages("lavaan", dependencies= T, repos=repos)
 ```
 
-## 4. ノートブックで作成したファイルやフォルダーをダウンロードする
+## 4. ノートブックで作成したファイルやフォルダーのダウンロード
 * 同じPCでもDockerは隔離されており、別のファイルシステムです。そこで、DockerからPCのファイルシステムにダウンロードすることが必要です。方法は、一度、tarファイルまたはgzipファイルに圧縮してからPCのファイルシステムにダウンロードし、ダウンロードしたファイルを展開します。
 
