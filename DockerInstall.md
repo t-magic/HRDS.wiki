@@ -8,7 +8,7 @@
 
 ---
 
-##3．SEMなどのインストール
+## 3．SEMなどのインストール
 * Rのノートブックを作成し、以下を順番に実行します。
 ```
 repos = "https://cran.ism.ac.jp"
@@ -18,4 +18,6 @@ install.packages("GPArotation", dependencies= T, repos = repos)
 install.packages("lavaan", dependencies= T, repos=repos)
 ```
 
+## 4. ノートブックで作成したファイルやフォルダーをダウンロードする
+* 同じPCでもDockerは隔離されており、別のファイルシステムです。そこで、DockerからPCのファイルシステムにダウンロードすることが必要です。方法は、一度、tarファイルまたはgzipファイルに圧縮してからPCのファイルシステムにダウンロードし、ダウンロードしたファイルを展開します。
 
