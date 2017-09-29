@@ -5,6 +5,9 @@
 ## 2. Kitematicの起動
 * 下記の[tsutomu7/jupyter]ではなく、「jupyter/r-notebook」を入れて、「jupyter/r-notebook」を選び、[CREATE]ボタンを押してください。
 ![](https://camo.qiitausercontent.com/01fffbb8a686e48cabc2b23237e73ee31c04781e/68747470733a2f2f71696974612d696d6167652d73746f72652e73332e616d617a6f6e6177732e636f6d2f302f31333935352f30616234653834622d316439632d646433352d316638372d6137353561303534396566382e706e67)
+
+---
+
 ##3．SEMなどのインストール
 * Rのノートブックを作成し、以下を順番に実行します。
 ```
