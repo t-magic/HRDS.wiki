@@ -1,0 +1,6 @@
+# Dockerを使ったインストール
+* 参考: [DockerでJupyterを起動するまで - Qiita](https://qiita.com/SaitoTsutomu/items/29414e2d4f30b2bc94ae)
+## 1. Docker Toolbox
+* [Docker Toolboxから](https://www.docker.com/products/docker-toolbox)インストーラをダウンロードして、インストールしてください。
+## 2. Kitematicの起動
+![](https://camo.qiitausercontent.com/01fffbb8a686e48cabc2b23237e73ee31c04781e/68747470733a2f2f71696974612d696d6167652d73746f72652e73332e616d617a6f6e6177732e636f6d2f302f31333935352f30616234653834622d316439632d646433352d316638372d6137353561303534396566382e706e67)
