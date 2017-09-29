@@ -1,7 +1,8 @@
 # Dockerを使ったインストール
 * 参考: [DockerでJupyterを起動するまで - Qiita](https://qiita.com/SaitoTsutomu/items/29414e2d4f30b2bc94ae)
 ## youtube
-* [Rの入ったJupyterをDockerで動かす](https://youtu.be/FyqLweKts-8)
+1. [Rの入ったJupyterをDockerで動かす](https://youtu.be/FyqLweKts-8)
+---
 ## 1. Docker Toolbox
 * [Docker Toolboxから](https://www.docker.com/products/docker-toolbox)インストーラをダウンロードして、インストールしてください。
 ## 2. Kitematicの起動
