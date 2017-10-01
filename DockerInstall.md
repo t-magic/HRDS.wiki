@@ -21,6 +21,7 @@ install.packages("GPArotation", dependencies= T, repos = repos)
 install.packages("lavaan", dependencies= T, repos=repos)
 ```
 * [使用データ](https://drive.google.com/file/d/0B5WhPtCmRL2EZHlPSHRrLUM1ODA/view?usp=sharing)
+* [参照用 SEM_R.ipynb](https://github.com/t-magic/HRDS/blob/master/SEM/SEM_R.ipynb)
 ---
 
 ## 4. ノートブックで作成したファイルやフォルダーのダウンロード
