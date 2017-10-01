@@ -20,6 +20,10 @@ install.packages("psych", dependencies= T, repos = repos)
 install.packages("GPArotation", dependencies= T, repos = repos)
 install.packages("lavaan", dependencies= T, repos=repos)
 ```
+* [使用データ](https://drive.google.com/file/d/0B58FUymlrqh9Wkhra09seEkyWGs/view?usp=sharing)
+
+---
+
 ## 4. ノートブックで作成したファイルやフォルダーのダウンロード
 * 同じPCでもDockerは隔離されており、別のファイルシステムです。そこで、DockerからPCのファイルシステムにダウンロードすることが必要です。方法は、一度、tarファイルまたはgzipファイルに圧縮してからPCのファイルシステムにダウンロードし、ダウンロードしたファイルを展開します。
 ```
