@@ -4,6 +4,9 @@
 1. [Rの入ったJupyterをDockerで動かす(インストール)](https://youtu.be/FyqLweKts-8)
 1. [Rの入ったJupyterをDockerで動かす2(DockerでSEM)](https://youtu.be/KnbGnSmMEbs)
 1. [Rの入ったJupyterをDockerで動かす3(PCでGraphviz)](https://youtu.be/yjYGBzXsvds)
+
+### Dockerを使う理由
+* JupyterにRをインストールする際に、各PC(Windows)の状態により、設定する項目が異なるようです。そこで、Dockerという隔離された環境を使うことにより、
 ---
 ## 1. Docker Toolbox
 * [Docker Toolboxから](https://www.docker.com/products/docker-toolbox)インストーラをダウンロードして、インストールしてください。
