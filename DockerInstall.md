@@ -12,17 +12,19 @@
 
 ---
 
-## 3．SEMなどのインストール
+## 3．SEMなどのインストール(Docker向け)
 * [ダウンロード](https://drive.google.com/file/d/0B5WhPtCmRL2EaTllYklEYUxYd2s/view?usp=sharing)
 ---
-
-## 4. ノートブックで作成したファイルやフォルダーのダウンロード
+## 4. Graphvizのインストール(PC向け)
+* [ダウンロード](https://drive.google.com/file/d/0B5WhPtCmRL2EaTllYklEYUxYd2s/view?usp=sharing)
+---
+## 5. ノートブックで作成したファイルやフォルダーのダウンロード
 * 同じPCでもDockerは隔離されており、別のファイルシステムです。そこで、DockerからPCのファイルシステムにダウンロードすることが必要です。方法は、一度、tarファイルまたはgzipファイルに圧縮してからPCのファイルシステムにダウンロードし、ダウンロードしたファイルを展開します。
 ```
 tar zcvf work.tar.gz work
 ```
 ---
-## 5. VirtualBoxの停止
+## 6. VirtualBoxの停止
 
 ---
 * ~~[使用データ](https://drive.google.com/file/d/0B5WhPtCmRL2EZHlPSHRrLUM1ODA/view?usp=sharing)~~
