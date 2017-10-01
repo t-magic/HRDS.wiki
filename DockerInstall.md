@@ -15,7 +15,7 @@
 ## 3．SEMなどのインストール(Docker向け)
 * [ダウンロード](https://drive.google.com/file/d/0B5WhPtCmRL2EaTllYklEYUxYd2s/view?usp=sharing)
 ---
-## 4. Graphvizのインストール(PC向け)
+## 4. Graphvizのインストールと描画(PC向け)
 * [ダウンロード](https://drive.google.com/file/d/0B5WhPtCmRL2EaTllYklEYUxYd2s/view?usp=sharing)
 ---
 ## 5. ノートブックで作成したファイルやフォルダーのダウンロード
