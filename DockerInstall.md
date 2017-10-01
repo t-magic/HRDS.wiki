@@ -6,7 +6,9 @@
 1. [Rの入ったJupyterをDockerで動かす3(PCでGraphviz)](https://youtu.be/yjYGBzXsvds)
 
 ### Dockerを使う理由
-* JupyterにRをインストールする際に、各PC(Windows)の状態により、設定する項目が異なるようです。そこで、Dockerという隔離された環境を使うことにより、
+* JupyterにRをインストールする際に、各PC(Windows)により、設定する項目が異なるようです。そこで、Dockerという隔離された環境を使うことで、その中では共通の設定で済ませることができるようにします。
+* ただし、描画で使用するGraphvizをDockerにインストールする際、手順が複雑なので、今回は、PC側のJupyterを使用することにしました。
+* 以下のyoutubeを3本見ると、全体がわかるようにしました。どうぞご覧ください。
 ---
 ## 1. Docker Toolbox
 * [Docker Toolboxから](https://www.docker.com/products/docker-toolbox)インストーラをダウンロードして、インストールしてください。
