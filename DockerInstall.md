@@ -3,6 +3,7 @@
 ## youtube
 1. [Rの入ったJupyterをDockerで動かす(インストール)](https://youtu.be/FyqLweKts-8)
 1. [Rの入ったJupyterをDockerで動かす2(SEM)](https://youtu.be/KnbGnSmMEbs)
+1. [Rの入ったJupyterをDockerで動かす3(Graphviz)](https://youtu.be/yjYGBzXsvds)
 ---
 ## 1. Docker Toolbox
 * [Docker Toolboxから](https://www.docker.com/products/docker-toolbox)インストーラをダウンロードして、インストールしてください。
