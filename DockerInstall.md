@@ -12,11 +12,11 @@
 
 ---
 
-## 3．SEMなどのインストール(Docker向け)
-* [ダウンロード](https://drive.google.com/file/d/0B5WhPtCmRL2EaTllYklEYUxYd2s/view?usp=sharing)
+## 3．SEMなどのインストール(DockerのLinux向け)
+* [ダウンロード](https://drive.google.com/file/d/0B5WhPtCmRL2EQmNCZFhTV2dvczA/view?usp=sharing)
 ---
-## 4. Graphvizのインストールと描画(PC向け)
-* [ダウンロード](https://drive.google.com/file/d/0B5WhPtCmRL2Ed3ZXUENWNVhrNlk/view?usp=sharing)
+## 4. Graphvizのインストールと描画(PCのWindows向け)
+* [ダウンロード](https://drive.google.com/file/d/0B5WhPtCmRL2EOE9zeXFVX0d4U0U/view?usp=sharing)
 ---
 ## 5. ノートブックで作成したファイルやフォルダーのダウンロード
 * 同じPCでもDockerは隔離されており、別のファイルシステムです。そこで、DockerからPCのファイルシステムにダウンロードすることが必要です。方法は、一度、tarファイルまたはgzipファイルに圧縮してからPCのファイルシステムにダウンロードし、ダウンロードしたファイルを展開します。
