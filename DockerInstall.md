@@ -1,7 +1,7 @@
 # Dockerを使ったインストール
 * 参考: [DockerでJupyterを起動するまで - Qiita](https://qiita.com/SaitoTsutomu/items/29414e2d4f30b2bc94ae)
 ## Dockerを使う理由
-* JupyterにRをインストールする際に、各PC(Windows)により、設定する項目が異なるようです。そこで、Dockerという隔離された環境を使うことで、その中では共通の設定で済ませることができるようにします。
+* JupyterにRをインストールする際に、各PC(Windows)により、設定する項目が異なるようです。そこで、Dockerという隔離された環境を使うことで、その中では共通の設定で済ませることができます。
 * ただし、描画で使用するGraphvizをDockerにインストールする際、手順が複雑なので、今回は、PC側のJupyterを使用することにしました。
 * 以下のyoutubeを3本見ると、全体がわかるようにしました。どうぞご覧ください。
 ---
