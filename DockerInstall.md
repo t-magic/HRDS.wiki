@@ -19,6 +19,29 @@ install.packages("openxlsx", dependencies= T, repos=repos)
 install.packages("psych", dependencies= T, repos = repos)
 install.packages("GPArotation", dependencies= T, repos = repos)
 install.packages("lavaan", dependencies= T, repos=repos)
+
+# ライブラリーの読み込み
+library(openxlsx)
+library(psych)
+library(GPArotation)
+library(lavaan)
+#library(semPlot)
+
+getwd()
+
+m1<-read.csv("data/hr_test_data3.csv")
+head(m1)
+
+cor(m1)  #アンケート設問間の共分散値を確認する（出力する）
+
+cortest.bartlett(m1) #Bartlettテスト
+
+res2<-fa.parallel(m1, fa="pc") #因子数を算出する
+res3<-fa(m1, fm="minres", nfactors=5, rotate="oblimin", scores=TRUE)
+print(res3,sort=TRUE,cut=.3)
+
+
+
 ```
 * [使用データ](https://drive.google.com/file/d/0B5WhPtCmRL2EZHlPSHRrLUM1ODA/view?usp=sharing)
 * [参照用 SEM_R.ipynb](https://github.com/t-magic/HRDS/blob/master/SEM/SEM_R.ipynb)
