@@ -1,8 +1,8 @@
 # Dockerを使ったインストール
 * 参考: [DockerでJupyterを起動するまで - Qiita](https://qiita.com/SaitoTsutomu/items/29414e2d4f30b2bc94ae)
 ## youtube
-1. [Rの入ったJupyterをDockerで動かす](https://youtu.be/FyqLweKts-8)
-1. [Rの入ったJupyterをDockerで動かす2](https://youtu.be/KnbGnSmMEbs)
+1. [Rの入ったJupyterをDockerで動かす(インストール)](https://youtu.be/FyqLweKts-8)
+1. [Rの入ったJupyterをDockerで動かす2(SEM)](https://youtu.be/KnbGnSmMEbs)
 ---
 ## 1. Docker Toolbox
 * [Docker Toolboxから](https://www.docker.com/products/docker-toolbox)インストーラをダウンロードして、インストールしてください。
