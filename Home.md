@@ -9,6 +9,8 @@ Welcome to the HRDS wiki!
 1. [2017年9月25日](2017_09_25)
 
 ---
-
-# Docker
-1. [Dockerを使ったインストール](DockerInstall)
+### ベイズの定理
+* [ベイズの定理](https://mathtrain.jp/bayes)
+---
+### Docker
+* [Dockerを使ったインストール](DockerInstall)
