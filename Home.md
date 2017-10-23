@@ -10,8 +10,7 @@ Welcome to the HRDS wiki!
 1. [2017年9月25日](2017_09_25)
 
 ---
-### ベイズの定理
+### 参考
 * [ベイズの定理](https://mathtrain.jp/bayes)
----
-### Docker
 * [Dockerを使ったインストール](DockerInstall)
+* [HRデータ分析手法](HRDataAnalysisMethods)
