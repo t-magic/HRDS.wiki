@@ -14,3 +14,4 @@ Welcome to the HRDS wiki!
 * [ベイズの定理](https://mathtrain.jp/bayes)
 * [Dockerを使ったインストール](DockerInstall)
 * [HRデータ分析手法](HRDataAnalysisMethods)
+* [Rをそのまま使う](SEM-With-R-GUI)
