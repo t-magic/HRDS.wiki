@@ -11,6 +11,7 @@ Welcome to the HRDS wiki!
 
 ---
 ### 参考
+* [Jupyterのインストールがうまくいかない場合](Jupyterのインストールがうまくいかない場合)
 * [ベイズの定理](https://mathtrain.jp/bayes)
 * [Dockerを使ったインストール](DockerInstall)
 * [HRデータ分析手法](HRDataAnalysisMethods)
