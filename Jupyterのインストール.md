@@ -10,3 +10,8 @@
 
 #### Jupyter 03 基本の「ん」
 [![](https://i.ytimg.com/vi/Tcu7dFgFxeA/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCeBGKYQIConhDm6I7tMcpGIqpQPQ)](https://youtu.be/Tcu7dFgFxeA)
+
+#### 3. 追加のインストール
+```
+conda install -c r r-essentials
+```
