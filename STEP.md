@@ -1,0 +1,8 @@
+Welcome to the keep2git wiki!
+
+| 番号 | 目的 | 説明 | 参照URL |
+|:------------:|:-----------|:------------|:------------|
+| 1 | Jupyterのインストール | 最初に行ってください。 | [Jupyterのインストール](https://github.com/t-magic/HRDS/wiki/Jupyterのインストール) |
+| 2 | JupyterにRを追加する | Jupyterの中でRを使えるようにします。うまくいかない場合は、単独でRをインストールしてください。| [Using R with conda](https://conda.io/docs/user-guide/tasks/use-r-with-conda.html)|
+| 3 | SEM | たとえば、「1から5までのどれかを選んでください」という質問が多数ある場合に用います。 | https://github.com/t-magic/SEM からダウンロードし、[SEM_R3.ipynb](https://github.com/t-magic/SEM/blob/master/SEM_R3.ipynb) のように実行します。 |
+| 4 | poLCA | たとえば、フリーアンサーの内容を類型化する場合に用います。 |  |
