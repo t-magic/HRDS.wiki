@@ -8,3 +8,5 @@
 | 4 | 共起語の潜在クラスモデリング(poLCA)を試す | たとえば、フリーアンサーの内容を類型化する場合に用います。 | [t-magic/poLCA](https://github.com/t-magic/poLCA)  からダウンロードし、[poLCA/poLCA_Py.ipynb](https://github.com/t-magic/poLCA/blob/master/poLCA_Py.ipynb) のように実行します。 |
 | 5 | フリーアンサーの見える化ソフト(PPMP)を試す | 複数のフリーアンサーをさまざまな角度から集約してわかりやすく可視化する場合に用います。 | [SOFT/PPMP.md](https://github.com/t-magic/SOFT/blob/master/PPMP/PPMP.md) に沿ってインストールします。(Windows版のみ) |
 
+# リンク
+* [リンク](LINK)
