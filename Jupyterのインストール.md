@@ -1,6 +1,6 @@
 ### 1. Jupyterのインストール
 * [Downloads | Anaconda](https://www.anaconda.com/download/)
-    * 参考: [t-magic/HRDS: HRデータサイエンティストWG](https://github.com/t-magic/HRDS)
+    * 参考: [HRDS | HRデータサイエンティストWG](https://t-magic.github.io/HRDS/)
 ### 2. Jupyterのきほん
 #### Jupyter 01 基本の「き」
 [![](https://i.ytimg.com/vi/v8Po-11B6D4/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCtAhWYPmm9pjPHc4bfICChxltjKw)](https://youtu.be/v8Po-11B6D4)
