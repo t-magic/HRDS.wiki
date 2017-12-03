@@ -9,8 +9,7 @@
       ```
       library(Rserve); Rserve(args = "--vanilla")
       ```
-3. 強制終了するには
-   * コマンドプロンプト(Macはターミナル)で
+   * Rserveを強制終了するには、コマンドプロンプト(Macはターミナル)で
       ```
       $ killall Rserve
       ```
