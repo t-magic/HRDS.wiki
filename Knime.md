@@ -1,9 +1,25 @@
+## Rをインストールする
+1. [R: The R Project for Statistical Computing](https://www.r-project.org/)から、Rをインストールする。
+2. 使用するパッケージをインストールする。
+   * 分析で使用するもの
+      ```
+      install.packages("openxlsx", repos="http://cran.us.r-project.org")
+      install.packages("psych", repos = "http://cran.us.r-project.org")
+      install.packages("GPArotation", repos = "http://cran.us.r-project.org")
+      install.packages("lavaan", repos="http://cran.us.r-project.org")
+      ```
+   * サーバー機能のために必要なもの
+       ```
+       install.packages('Rserve')
+       # install.packages('Cairo')
+       ```
+
+3. Macでは、次のパッケージのインストールも必要かもしれない。
+   ```
+   ```
+---
 ## Rを立上げるときにすること(作成中)
 1. 準備
-    ```
-    install.packages('Rserve')
-    install.packages('Cairo')
-    ```
 2. 毎回
    * Rserveを起動する
       ```
