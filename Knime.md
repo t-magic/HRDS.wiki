@@ -28,6 +28,6 @@
       * [r - How to close Rserve from the command line - Stack Overflow](https://stackoverflow.com/questions/30052985/how-to-close-rserve-from-the-command-line)
 ---
 ## SEM分析2
-* [ダウンロード](https://github.com/t-magic/SEM/blob/master/knime/SEM%E5%88%86%E6%9E%902.knar.knwf)
+* [ダウンロード](https://github.com/t-magic/SEM/blob/master/knime/SEM分析2.knar.knwf)
 * 実装ノート
    * SEM分析は、RのServer(Rserve)を立上げて行う方法でだけ動作した。ただしこの方法では、画像が表示されるようにはできない。そこで、Rserveを使わない方法で画像を表示している。
