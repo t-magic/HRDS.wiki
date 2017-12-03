@@ -13,4 +13,5 @@
       ```
       $ killall Rserve
       ```
-   * [r - How to close Rserve from the command line - Stack Overflow](https://stackoverflow.com/questions/30052985/how-to-close-rserve-from-the-command-line)
+   * 参考
+      * [r - How to close Rserve from the command line - Stack Overflow](https://stackoverflow.com/questions/30052985/how-to-close-rserve-from-the-command-line)
