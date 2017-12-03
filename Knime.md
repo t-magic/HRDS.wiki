@@ -13,14 +13,9 @@
        install.packages('Rserve')
        # install.packages('Cairo')
        ```
-
-3. Macでは、次のパッケージのインストールも必要かもしれない。
-   ```
-   ```
 ---
-## Rを立上げるときにすること(作成中)
-1. 準備
-2. 毎回
+## Rを立上げるときにすること
+1. 毎回
    * Rserveを起動する
       ```
       library(Rserve); Rserve(args = "--vanilla")
