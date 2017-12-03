@@ -3,10 +3,10 @@
 2. 使用するパッケージをインストールする。
    * 分析で使用するもの
       ```
-      install.packages("openxlsx", repos="http://cran.us.r-project.org")
-      install.packages("psych", repos = "http://cran.us.r-project.org")
-      install.packages("GPArotation", repos = "http://cran.us.r-project.org")
-      install.packages("lavaan", repos="http://cran.us.r-project.org")
+      install.packages("openxlsx", dependencies=TRUE, repos="http://cran.us.r-project.org")
+      install.packages("psych", dependencies=TRUE, repos = "http://cran.us.r-project.org")
+      install.packages("GPArotation", dependencies=TRUE, repos = "http://cran.us.r-project.org")
+      install.packages("lavaan", dependencies=TRUE, repos="http://cran.us.r-project.org")
       ```
    * サーバー機能のために必要なもの
        ```
