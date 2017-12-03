@@ -1,13 +1,14 @@
-# Rを立上げるときにすること(作成中)
+## Rを立上げるときにすること(作成中)
 1. 準備
     ```
     install.packages('Rserve')
     install.packages('Cairo')
     ```
 2. 毎回
-    ```
-    library(Rserve); Rserve(args = "--vanilla")
-    ```
+   * Rserveを起動する
+      ```
+      library(Rserve); Rserve(args = "--vanilla")
+      ```
 3. 強制終了するには
    * コマンドプロンプト(Macはターミナル)で
       ```
