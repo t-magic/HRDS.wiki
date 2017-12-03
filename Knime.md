@@ -1,4 +1,4 @@
-# Rを立上げる(作成中)
+# Rを立上げるときにすること(作成中)
 1. 準備
     ```
     install.packages('Rserve')
@@ -8,4 +8,9 @@
     ```
     library(Rserve); Rserve(args = "--vanilla")
     ```
-
+3. 強制終了するには
+   * コマンドプロンプト(Macはターミナル)で
+      ```
+      $ killall Rserve
+      ```
+   * [r - How to close Rserve from the command line - Stack Overflow](https://stackoverflow.com/questions/30052985/how-to-close-rserve-from-the-command-line)
