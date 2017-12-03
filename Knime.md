@@ -29,6 +29,6 @@
 ---
 ## SEM分析2
 * ダウンロード
-   * [ダウンロード](https://github.com/t-magic/SEM/blob/master/knime/SEM分析2.knar.knwf)
+   * [SEM分析2](https://github.com/t-magic/SEM/blob/master/knime/SEM分析2.knar.knwf)
 * 実装ノート
    * SEM分析は、RのServer(Rserve)を立上げて行う方法でだけ動作した。ただしこの方法では、画像が表示されるようにはできない。そこで、Rserveを使わない方法で画像を表示している。
