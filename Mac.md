@@ -6,3 +6,9 @@
       ```
 * Xcodeをインストールする
    * [Xcode を Mac App Store で](https://itunes.apple.com/jp/app/xcode/id497799835?mt=12)
+
+* Graphvizをインストールする
+   * [MacでDoxygenとGraphvizを使ってクラス図を出力する - Qiita](https://qiita.com/ysk24ok/items/5460e65e31d95ec5d9a8)
+      ```
+      $ brew install graphviz
+      ```
