@@ -12,3 +12,4 @@
       ```
       $ brew install graphviz
       ```
+1. [Atom](https://atom.io/)
