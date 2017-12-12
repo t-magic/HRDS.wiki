@@ -1,5 +1,6 @@
 ## 【社会人のためのデータサイエンス演習】
 * [講義配信スケジュール(ログインが必要です)](https://lms.gacco.org/courses/course-v1:gacco+ga063+2017_11/courseware/022bd70ec1bd4cdd8f5090a7aa657814/2e301f733c77478cac30fce22652fcb7/)
+* [講義配信スケジュールのコピー(PDF)](https://github.com/t-magic/HRDS/blob/master/%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99/gacco/%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%20_%20%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%20_%20%E8%AC%9B%E5%BA%A7%E7%95%AA%E5%8F%B7%E3%80%8Cga063%E3%80%8D%E3%82%92%E5%AD%A6%E7%BF%92%E3%81%99%E3%82%8B%20_%20gacco.pdf)
 ## 講義はyoutubeにありますので、以下のリンクから視聴できます。
 ### 第1週
 1. ★☆☆☆☆ [1-1. ”データサイエンス”力の高い人材育成について](https://youtu.be/ucFQ4qqdzJ0)
