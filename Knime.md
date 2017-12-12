@@ -1,6 +1,6 @@
 ## Rをインストールする
 1. [R: The R Project for Statistical Computing](https://www.r-project.org/)から、Rをインストールする。
-1. 管理者モードでRを起動する。
+1. 32ビット(i386)版Rを「管理者として実行」で起動する。
 1. 使用するパッケージをインストールする。
    * 分析で使用するもの
       ```
@@ -17,6 +17,13 @@
 ---
 ## Rを立上げるときにすること
 1. 毎回
+   * ライブラリーを読み込む
+      ```
+      library(openxlsx)
+      library(psych)
+      library(GPArotation)
+      library(lavaan)
+      ```
    * Rserveを起動する
       ```
       library(Rserve); Rserve(args = "--vanilla")
