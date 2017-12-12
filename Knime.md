@@ -1,6 +1,11 @@
+# Knime 3.4.2の場合
+* Knime 3.5は仕様が変更されているので、まだSEMの準備ができていません。
 ## Rをインストールする
 1. [R: The R Project for Statistical Computing](https://www.r-project.org/)から、Rをインストールする。
-1. Knimeで、File -> Preferences -> RのPath to R homeを設定する。(例: C:\Program Files\R\R-3.4.3)
+1. Knimeで、File -> Preferences -> RのPath to R homeを設定する。
+      * 例(Windows): C:\Program Files\R\R-3.4.3
+1. Knimeで、File -> Preferences -> Python (Labs)のPath to Python 3 executablesを設定する。
+      * 例(Windows): C:\Program Files\R\R-3.4.3
 1. Rを「管理者として実行」で起動する。
 1. 使用するパッケージをインストールする。
    * 分析で使用するもの
