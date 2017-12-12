@@ -16,7 +16,6 @@
 ---
 
 ## Python/Rの動作環境
-### Jupyter、Docker、Knime
 |  |Jupyter  |Docker  |Knime  |
 |---|---|---|---|
 |オンプレミス  |OK  |OK  |OK  |
