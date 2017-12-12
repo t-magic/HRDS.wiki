@@ -7,4 +7,16 @@
 ## 4. IBM Cloud (Light Account)
 1. [IBM Cloud - Japan](https://www.ibm.com/cloud-computing/jp/ja/?version=manifest&S_PKG=&cm_mmc=Search_Google-_-PLN1032_PRG1219-_-JP-_-ibm+cloud_Exact_JP_&cm_mmca1=000016OY&cm_mmca2=10004048&cm_mmca7=1028852&cm_mmca8=kwd-299762552132&cm_mmca9=d969c22b-8338-4eba-b210-2b1e9cbdc132&cm_mmca10=231682027612&cm_mmca11=e&mkwid=d969c22b-8338-4eba-b210-2b1e9cbdc132_620_16417)
 
-## マルチクラウド(複数のクラウドの使用)、ハイブリッドクラウド(オンプレとクラウドの併用)
+---
+
+## 利用形態
+1. マルチクラウド(複数のクラウドの使用)
+1. ハイブリッドクラウド(オンプレとクラウドの併用)
+
+---
+
+## Jupyter、R、Docker、Knime
+|a  |b  |c  |
+|---|---|---|
+|1  |2  |3  |
+|4  |5  |6  |
