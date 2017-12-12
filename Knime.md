@@ -5,7 +5,7 @@
 1. Knimeで、File -> Preferences -> RのPath to R homeを設定する。
       * 例(Windows): C:\Program Files\R\R-3.4.3
 1. Knimeで、File -> Preferences -> Python (Labs)のPath to Python 3 executablesを設定する。
-      * 例(Windows): C:\Program Files\R\R-3.4.3
+      * 例(Windows): C:\ProgramData\Anaconda3\python.exe
 1. Rを「管理者として実行」で起動する。
 1. 使用するパッケージをインストールする。
    * 分析で使用するもの
