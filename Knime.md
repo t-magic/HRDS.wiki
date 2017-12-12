@@ -1,5 +1,7 @@
 # Knime 3.4.2の場合
 * Knime 3.5は仕様が変更されているので、まだSEMの準備ができていません。
+## Graphvizをインストールする
+* https://graphviz.gitlab.io/download/
 ## Rをインストールする
 1. [R: The R Project for Statistical Computing](https://www.r-project.org/)から、Rをインストールする。
 1. Knimeで、File -> Preferences -> RのPath to R homeを設定する。
