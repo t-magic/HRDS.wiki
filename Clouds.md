@@ -15,8 +15,12 @@
 
 ---
 
-## Jupyter、R、Docker、Knime
-|a  |b  |c  |
-|---|---|---|
-|1  |2  |3  |
-|4  |5  |6  |
+## Python/Rの動作環境
+### Jupyter、Docker、Knime
+|  |Jupyter  |Docker  |Knime  |
+|---|---|---|---|
+|オンプレミス  |OK  |OK  |OK  |
+|AWS  |OK  |OK  |OK?  |
+|GCP  |?  |?  |?  |
+|Azure  |?  |?  |?  |
+|IBM Cloud  |?  |?  |?  |
