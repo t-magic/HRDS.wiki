@@ -1,6 +1,7 @@
 ## Rをインストールする
 1. [R: The R Project for Statistical Computing](https://www.r-project.org/)から、Rをインストールする。
-2. 使用するパッケージをインストールする。
+1. 管理者モードでRを起動する。
+1. 使用するパッケージをインストールする。
    * 分析で使用するもの
       ```
       install.packages("openxlsx", dependencies=TRUE, repos="http://cran.us.r-project.org")
