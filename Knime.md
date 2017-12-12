@@ -1,6 +1,7 @@
 ## Rをインストールする
 1. [R: The R Project for Statistical Computing](https://www.r-project.org/)から、Rをインストールする。
-1. 32ビット(i386)版Rを「管理者として実行」で起動する。
+1. Knimeで、File -> Preferences -> RのPath to R homeを設定する。(例: C:\Program Files\R\R-3.4.3)
+1. Rを「管理者として実行」で起動する。
 1. 使用するパッケージをインストールする。
    * 分析で使用するもの
       ```
