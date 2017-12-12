@@ -6,3 +6,5 @@
 1. [Azure の無料アカウントを今すぐ作成しましょう | Microsoft Azure](https://azure.microsoft.com/ja-jp/free/?&WT.srch=1&wt.mc_id=AID631158_SEM_nB6brSOt&gclid=CjwKCAiAmb7RBRATEiwA7kS8VG4mDczBM8vJSeZgCyKm67GMBtXlbfrq9MsJiIjoIp1cPry2ahnRBxoCQd8QAvD_BwE)
 ## 4. IBM Cloud (Light Account)
 1. [IBM Cloud - Japan](https://www.ibm.com/cloud-computing/jp/ja/?version=manifest&S_PKG=&cm_mmc=Search_Google-_-PLN1032_PRG1219-_-JP-_-ibm+cloud_Exact_JP_&cm_mmca1=000016OY&cm_mmca2=10004048&cm_mmca7=1028852&cm_mmca8=kwd-299762552132&cm_mmca9=d969c22b-8338-4eba-b210-2b1e9cbdc132&cm_mmca10=231682027612&cm_mmca11=e&mkwid=d969c22b-8338-4eba-b210-2b1e9cbdc132_620_16417)
+
+## マルチクラウド(複数のクラウドの使用)、ハイブリッドクラウド(オンプレとクラウドの併用)
