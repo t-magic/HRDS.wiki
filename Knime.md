@@ -11,7 +11,7 @@
       ```
    * サーバー機能のために必要なもの
        ```
-       install.packages('Rserve', dependencies=TRUE, repos="http://cran.us.r-project.org"))
+       install.packages('Rserve', dependencies=TRUE, repos="http://cran.us.r-project.org")
        # install.packages('Cairo')
        ```
 ---
