@@ -15,15 +15,14 @@
 1.  [2-5. ビジネスにおける比較(1)（概要）](https://youtu.be/KlJuUd4Y1TY)
 1.  [2-6. ビジネスにおける比較(2)（適切なA/Bテストの活用）](https://youtu.be/-NhpOQ5We04)
 ### 第3週
+1.  [3-1. クロス集計の軸設定と見方](https://youtu.be/q2RhR9GYhEw)
+1.  [3-2. 散布図と相関の調べ方](https://youtu.be/HytueWz2V0Q)
+1.  [3-3. 相関関係と因果関係の違い](https://youtu.be/Vs4OXOG0-6I)
+1.  [3-4. 時系列データの見方](https://youtu.be/I7xGDsHUqNA)
+1.  [3-5. 時系列データの分解の方法](https://youtu.be/ecHxyl53Ryk)
 1.  [課題の補講　Excel分析演習](https://youtu.be/g1jMmF32dro)
-1.  []()
-1.  []()
-1.  []()
-1.  []()
-1.  []()
 
-
-
+---
 
 ## 滋賀大学
 1. [データサイエンスとは (滋賀大学データサイエンス学部)](https://youtu.be/J60nT185sio)
