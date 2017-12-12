@@ -28,7 +28,7 @@
       ```
       library(Rserve); Rserve(args = "--vanilla")
       ```
-   * Rserveを強制終了するには、コマンドプロンプト(Macはターミナル)で
+   * Rserveを強制終了するには、タスクマネージャーでRserveを終了させる。Macの場合はターミナルで
       ```
       $ killall Rserve
       ```
