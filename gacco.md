@@ -9,14 +9,14 @@
 1.  [1-4.データサイエンスの将来](https://youtu.be/0wAKF9PKQTQ)
 1.  [1-5.PPDACサイクルに沿った問題解決の進め方](https://youtu.be/odd5LMkShLA)
 1.  [1-6.分析の設計手法](https://youtu.be/e0fKrTK6mxM)
-### 第2週
+### 第2週([教材](https://github.com/t-magic/HRDS/blob/master/%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99/gacco/week2.pdf))
 1.  [2-1. Analysis（分析）とは](https://youtu.be/JFukekDCkVc)
 1.  [2-2. 1変数の状況の把握(1)（可視化の活用）](https://youtu.be/bTIexfjoGVc)
 1.  [2-3. 1変数の状況の把握(2)（代表値の活用）](https://youtu.be/pZRL1SWtDnE)
 1.  [2-4. 比較して2変数の関係を見る](https://youtu.be/tIUZy1CZuec)
 1.  [2-5. ビジネスにおける比較(1)（概要）](https://youtu.be/KlJuUd4Y1TY)
 1.  [2-6. ビジネスにおける比較(2)（適切なA/Bテストの活用）](https://youtu.be/-NhpOQ5We04)
-### 第3週
+### 第3週([教材](https://github.com/t-magic/HRDS/blob/master/%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99/gacco/week3_0512.pdf))
 1.  [3-1. クロス集計の軸設定と見方](https://youtu.be/q2RhR9GYhEw)
 1.  [3-2. 散布図と相関の調べ方](https://youtu.be/HytueWz2V0Q)
 1.  [3-3. 相関関係と因果関係の違い](https://youtu.be/Vs4OXOG0-6I)
