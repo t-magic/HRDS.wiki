@@ -16,4 +16,5 @@ https://www.ibm.com/cloud-computing/jp/ja/
 　　　　＞『CLOUD FOUNDRY組織＝自分のアカウント』  
 　　と選ぶと出てくるDataScienceExperienceの行から、jupyter環境に入ります。  
 
-* https://dataplatform.ibm.com/home?context=analytics
+* [IBM Data Science Experience is part of Watson Data Platform.](https://dataplatform.ibm.com/home?context=analytics)
+* [ダッシュボード](https://console.bluemix.net/dashboard/apps/)
